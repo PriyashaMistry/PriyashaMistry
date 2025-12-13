@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Priyasha 👋
 
-<!--
-**PriyashaMistry/PriyashaMistry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cybersecurity & Digital Forensics Student  
+🔐 Exploring Network Security & Digital Forensics  
 
-Here are some ideas to get you started:
+## 🛠 Skills & Tools
+- Networking: TCP/IP, DNS, HTTP/HTTPS
+- Cybersecurity Tools: Wireshark, Nmap, Autopsy
+- Programming: Python (Basics), C/C++
+- Platforms: Windows, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- Network Traffic Analysis using Wireshark (In progress)
+
+## 📫 Connect with Me
+- Email: priyasham.2309@gmail.com
