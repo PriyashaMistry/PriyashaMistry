@@ -18,16 +18,17 @@
 
 ## 📂 Projects
 
-### 🔍 TrustGuard (in progress)
-A six-module OSINT forensic framework that verifies online identities using public data.  
-- SHA-256 image hashing for integrity ✅
-- ExifTool metadata extraction ✅
-- Sherlock + Maigret platform scanning (in progress)
-- Cross-platform profile & location cross-referencing
-- Rule-based trust score (0–100) with risk level
-- Downloadable investigation report export
+### 🔍 TrustGuard (in progress — team of 2)
+An OSINT-based digital forensic framework for online identity verification and credibility assessment.
+Built with Python, Flask, SQLite. Six modules:
+- M1: Input & evidence collection (SHA-256 integrity hashing) — Amruta
+- M2: Username enumeration (Sherlock, Maigret) — **Priyasha**
+- M3: EXIF image analysis (ExifTool) — Amruta
+- M4: Profile consistency analysis — **Priyasha**
+- M5: Trust score engine (0–100, risk level) — Amruta
+- M6: Report generation — **Priyasha**
 
-*2 of 6 modules complete.*
+Status: design/SRS complete; implementation in progress.
 
 ### 🌐 Network Traffic Analysis using Wireshark (in progress)
 Analysing captured traffic to identify protocols, anomalies, and indicators.
